@@ -386,6 +386,14 @@ final class KeyboardSettingsPanelView: UIView {
         SystemClipboardAction.allCases.forEach { action in
             systemClipboardActionsSection.addArrangedSubview(makeSystemClipboardActionOption(for: action))
         }
+
+        let pastePermissionLabel = UILabel()
+        pastePermissionLabel.font = .preferredFont(forTextStyle: .footnote)
+        pastePermissionLabel.adjustsFontForContentSizeCategory = true
+        pastePermissionLabel.textColor = KeyboardTheme.secondaryLabelColor
+        pastePermissionLabel.numberOfLines = 0
+        pastePermissionLabel.text = "To paste without repeated prompts, choose Allow in iPhone Settings → Apps → SweetKeyboard → Paste from Other Apps."
+        systemClipboardActionsSection.addArrangedSubview(pastePermissionLabel)
     }
 
     private func makeSystemClipboardActionOption(for action: SystemClipboardAction) -> UIView {

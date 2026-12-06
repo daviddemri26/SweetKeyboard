@@ -706,6 +706,17 @@ private struct ClipboardToolsSettingsCard: View {
                     }
                 }
 
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("Paste without repeated prompts")
+                        .font(.system(.subheadline, design: .rounded).weight(.semibold))
+                        .foregroundStyle(AppTheme.primaryText)
+
+                    Text("Open iPhone Settings → Apps → SweetKeyboard → Paste from Other Apps and choose Allow. If the option is missing, copy text in another app and tap a native clipboard button in SweetKeyboard. Then check Settings again.")
+                        .font(.system(.footnote, design: .rounded))
+                        .foregroundStyle(AppTheme.secondaryText)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+
                 Text(footnote)
                     .font(.system(.footnote, design: .rounded))
                     .foregroundStyle(AppTheme.accent)

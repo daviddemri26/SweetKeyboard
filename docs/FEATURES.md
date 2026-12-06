@@ -315,6 +315,10 @@ Current privacy position:
 - No remote services
 - No typed text upload
 
+### Paste from Other Apps
+
+iOS 16.1 introduced a paste permission for each app. On iPhones that support SweetKeyboard, go to **Settings → Apps → SweetKeyboard → Paste from Other Apps** and choose **Allow** to paste without repeated prompts. If the setting is missing, copy text in another app and tap a native clipboard button in SweetKeyboard once, then check Settings again.
+
 ## Containing App Interface
 
 The app target is a setup and product-education surface, separate from the keyboard extension UI.
